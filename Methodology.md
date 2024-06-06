@@ -60,7 +60,7 @@ def get_playlist_data(playlist_id, access_token):
 ```
 ### Dataset Details
 
-The dataset used for the Spotify Recommender System project is sourced from the Spotify Web API. It includes a variety of features and metadata for a comprehensive set of tracks. Below are the details of the dataset:
+The dataset used for the project is sourced from the Spotify Web API. It includes a variety of features and metadata for a comprehensive set of tracks. Below are the details of the dataset:
 
 #### Data Source
 - **Spotify Web API**: The primary source for the dataset, which provides extensive information about tracks, artists, albums, and audio features.
@@ -100,7 +100,7 @@ The dataset used for the Spotify Recommender System project is sourced from the 
 
 1. **API Requests:**
    - The Spotify Web API was queried to retrieve data for tracks, artists, albums, and playlists.
-   - Endpoints such as `/tracks`, `/audio-features`, `/albums`, and `/playlists` were utilized.
+   - Endpoints such as `tracks`, `audio-features`, `albums`, and `playlists` were utilized.
 
 2. **Normalization and Preprocessing:**
    - Data was normalized using Min-Max scaling to ensure consistency across features.
