@@ -1,10 +1,10 @@
 ## References
 
-1. **Spotify Web API Documentation:** https://developer.spotify.com/documentation/web-api/
-2. **Scikit-Learn Documentation:** https://scikit-learn.org/stable/documentation.html
-3. **Spotipy:** https://spotipy.readthedocs.io/en/2.24.0/
+1. [**Spotify Web API Documentation**](https://developer.spotify.com/documentation/web-api/)
+2. [**Scikit-Learn Documentation**](https://scikit-learn.org/stable/documentation.html)
+3. [**Spotipy**](https://spotipy.readthedocs.io/en/2.24.0/)
 
-##### Literatures:
+#### Literatures:  
 1. *[Music Recommender System Based on Genre using Convolutional Recurrent Neural Networks. Gunawan, A. A., & Suhartono, D. (2019). Procedia Computer Science, 157, 99-109.](https://www.researchgate.net/publication/336198884_Music_Recommender_System_Based_on_Genre_using_Convolutional_Recurrent_Neural_Networks)*
 2. *[Multi Criteria Recommender System for Music using K-Nearest Neighbors and Weighted Product Method. Nofal, M. H., & Dharayani, R. (2021).  Indonesia Journal on Computing (Indo-JC)](https://socj.telkomuniversity.ac.id/ojs/index.php/indojc/article/view/575)*
 3. *[Deep learning in music recommendation systems. Schedl, M. (2019). Frontiers in Applied Mathematics and Statistics.](https://www.frontiersin.org/articles/10.3389/fams.2019.00044/full)*
